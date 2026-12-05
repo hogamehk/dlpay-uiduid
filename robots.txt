@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dlpay.uiduid.com/sitemap-index.xml
